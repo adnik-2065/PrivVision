@@ -1,6 +1,6 @@
 # Worker RESTARTED / Generation Invalidation During Long Agent Calls
 
-Investigation report — protocol: `SIH26 Worker Restart / Generation Investigation Prompt` (16 sections).
+Investigation report — protocol: `PrivVision Worker Restart / Generation Investigation Prompt` (16 sections).
 Date: 2026-09-25. Environment: Chromium (Playwright `chromium` channel, headless), fixtures `127.0.0.1:4173`, git `8f9ccea` + the uncommitted reliability round in the working tree.
 
 **Stated limitation: the Cloudflare tunnel was DOWN (curl exit 000) for this entire investigation, so no real-model run was possible. Every think window below is simulated** — either by pure elapsed time (Tests A–E) or by a local delayed `/agent` endpoint holding the request open 50 s with a valid production-wire reply (Test F). Prior rounds measured real-model latency at 40.1–41.4 s, so 50 s bounds the reported window.

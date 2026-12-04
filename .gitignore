@@ -167,3 +167,9 @@ ngrok.yaml
 tests/
 evidence/
 .freebuff/
+
+# Local editor and tool state
+.claude/
+.vscode/
+.idea/
+.DS_Store

@@ -41,7 +41,7 @@ The fixture server binds only to `127.0.0.1:4173`. Leave that terminal running d
 
 1. Open `chrome://extensions` in Chrome.
 2. Enable Developer mode.
-3. Choose **Load unpacked**, selecting the generated `SIH26/extension/dist/` directory.
+3. Choose **Load unpacked**, selecting the generated `PrivVision/extension/dist/` directory.
 4. Open `http://127.0.0.1:4173/`.
 5. Click this extension's toolbar icon on that page. This grants temporary `activeTab` access and opens the panel. The configured shortcut is Ctrl+Shift+Y if it is available in your browser.
 6. Enter a task description. In Phase 1 it labels the intended task in the panel; it is not sent to a planner.

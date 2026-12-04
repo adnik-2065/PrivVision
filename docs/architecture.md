@@ -1,6 +1,6 @@
 # Architecture
 
-This is the proposed design; none of the components are implemented yet.
+This document describes the original proposed design. The current implementation has moved beyond this plan in several areas; use the root README and `project-context.md` for implemented behavior.
 
 ## Main flow
 

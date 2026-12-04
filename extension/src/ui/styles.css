@@ -1,4 +1,4 @@
-/* SIH26 panel design system.
+/* PrivVision panel design system.
    One token set, defined for light and redefined for dark, so every surface in
    the panel — including the sections the redaction gateway and the agent render
    — is built from the same scale. Sizes stay at 11px and above: the panel is
