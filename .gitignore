@@ -167,6 +167,12 @@ ngrok.yaml
 tests/
 evidence/
 .freebuff/
+
+# Local editor and tool state
+.claude/
+.vscode/
+.idea/
+.DS_Store
 evidence-probe-after
 
 # Browser automation test artifacts (Playwright/Puppeteer): screenshots,

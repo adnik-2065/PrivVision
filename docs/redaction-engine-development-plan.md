@@ -1,4 +1,4 @@
-# SIH26 Redaction Engine — Implementation Handoff
+# PrivVision Redaction Engine — Implementation Handoff
 
 **Status:** Implementation plan only. It does not claim that redaction, export, server transport, or browser actions already exist.  
 **Audience:** The engineer/model implementing the local privacy and redaction stage.  

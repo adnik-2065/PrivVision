@@ -9,6 +9,7 @@ export { mergeMasks, domBounds } from '../src/privacy/geometry';
 export { documentRegionIsEvidence } from '../src/privacy/policy';
 export { fixture } from './privacy-fixture';
 export { inspectDocumentTiles, detectLocalDocuments } from '../src/vision/documents';
+export { ResultCache } from '../src/vision/reuse';
 export { collect } from '../src/dom/observe';
 export { act } from '../src/dom/act';
 export { planActions, executableNow } from '../src/agent/protocol';

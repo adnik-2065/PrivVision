@@ -1,4 +1,6 @@
-# Local page observation, OCR, and face detection
+# PrivVision extension
+
+This package builds the PrivVision Chrome side-panel extension for local page observation, OCR, face/document detection and privacy-preserving action planning.
 
 Chrome Manifest V3 extension with a React side panel. Captures the full scrollable page, reads English screenshot text with Tesseract.js, and locates faces with MediaPipe BlazeFace. Both run locally in workers and return confidence and original-image pixel bounds through `src/vision/contracts.ts`.
 
@@ -34,9 +36,7 @@ npm run test:browser
 The browser suite includes `real-panel.spec.ts`, which clicks buttons in the actual native side panel (not a normal tab displaying the panel HTML). It verifies text and faces, rescans, lazy images at the end of a page over 37,000 pixels tall, scroll/focus preservation, Stop/cleanup, and recovery at 100% and 125% zoom. Run it in a visible window as well: headless browsers can use overlay scrollbars and miss classic-scrollbar regressions.
 
 ```bash
-SIH26_HEADED=1 npx playwright test real-panel.spec.ts
-# Optional: use an installed Brave binary; adjust the path for your system.
-SIH26_BROWSER_PATH=/opt/brave.com/brave/brave SIH26_HEADED=1 npx playwright test real-panel.spec.ts
+npx playwright test real-panel.spec.ts
 ```
 
 These tests use isolated temporary browser profiles and the synthetic local fixture, not your normal browser profile or live faculty website.

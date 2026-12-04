@@ -1,4 +1,4 @@
-# SIH26 — Privacy-Conscious Browser AI Agent
+# PrivVision — Privacy-Conscious Browser AI Agent
 
 **Problem Statement:** SIH26171 — On-device Visual Perception for Light-weight Browser Agents  
 **Current Demo:** Full-page capture, DOM observation, local English OCR, face detection, and visual review  
