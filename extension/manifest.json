@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "SIH26 — Local observation",
+  "name": "PrivVision — Private Browser Agent",
   "version": "0.1.0",
   "minimum_chrome_version": "116",
-  "description": "Inspect visible page text and faces locally with Tesseract OCR and MediaPipe.",
+  "description": "Observe pages locally and redact sensitive visual and text content before AI-assisted actions.",
   "permissions": [
     "activeTab",
     "scripting",
@@ -12,7 +12,7 @@
     "debugger"
   ],
   "action": {
-    "default_title": "Open SIH26 local observer"
+    "default_title": "Open PrivVision"
   },
   "commands": {
     "_execute_action": {

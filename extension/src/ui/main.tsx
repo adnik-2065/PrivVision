@@ -142,7 +142,7 @@ function App() {
   const addLog = (kind: LogLine['kind'], text: string, detail?: unknown) => {
     // The panel has its own devtools console (right-click the panel → Inspect),
     // which is the only place the untruncated server reply can be read.
-    console.info(`[SIH26] ${kind}: ${text}`, detail ?? '');
+    console.info(`[PrivVision] ${kind}: ${text}`, detail ?? '');
     setLog(lines => [...lines, { at: new Date().toLocaleTimeString(), kind, text }].slice(-200));
   };
   const [ocr, setOcr] = useState<PerceptionResult>();
@@ -613,7 +613,7 @@ function App() {
     <header className="app-bar">
       <div className="identity">
         <span className="logo" aria-hidden="true">S</span>
-        <span className="identity-text"><strong>SIH26</strong><small>Private browser agent</small></span>
+        <span className="identity-text"><strong>PrivVision</strong><small>Private browser agent</small></span>
       </div>
       <div className="bar-actions">
         <span className={`shield${complete || taskRunning ? ' is-on' : ''}`}><i aria-hidden="true" />{complete || taskRunning ? 'Protected' : 'Local'}</span>
@@ -638,7 +638,7 @@ function App() {
           <textarea id="instruction" maxLength={2000} value={instruction} disabled={taskRunning} rows={3}
             onChange={event => setInstruction(event.target.value)} onFocus={warmModels}
             onKeyDown={event => { if (event.key === 'Enter' && (event.metaKey || event.ctrlKey)) { event.preventDefault(); if (!taskRunning) startRun(); } }}
-            placeholder="Ask SIH26 to do something on this page…" />
+            placeholder="Ask PrivVision to do something on this page…" />
           <div className="composer-bar">
             <span className="page-chip" title={state.origin || undefined}><i aria-hidden="true" />{host}</span>
             {!taskRunning

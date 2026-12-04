@@ -1,6 +1,6 @@
 # Frontend autocomplete suggestions & Enter-key support — implementation report
 
-Scope: SIH26 browser extension only (frontend). No backend.py, FastAPI, Ollama,
+Scope: PrivVision browser extension only (frontend). No backend.py, FastAPI, Ollama,
 Stage1/Stage2 prompts, backend action normalization, or CFG-008 changes. The
 backend's planned `{"action":"keypress","value":"Enter"}` step is already
 accepted and translated by this frontend today.
