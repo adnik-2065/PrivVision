@@ -166,11 +166,6 @@ Not implemented or not guaranteed:
 
 The supplied ONNX model is distributed with AGPL-3.0-related license metadata. Review [models/README.md](models/README.md) and applicable commercial terms before redistribution.
 
-## Contributors and acknowledgements
-
-- [Nikhil Anand](https://github.com/adnik-2065)
-- [Revenent-R](https://github.com/Revenent-R)
-
 Developed for the SIH 2026 hackathon context and the problem statement SIH26171.
 
 ## References
